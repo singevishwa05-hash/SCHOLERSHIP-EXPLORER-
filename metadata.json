@@ -1,0 +1,8 @@
+{
+  "name": "Remix Students Scholarship and Welfare Finder",
+  "description": "A web-based platform to discover, match, track, and manage scholarships and student welfare schemes based on your profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
